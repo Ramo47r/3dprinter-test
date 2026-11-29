@@ -1,311 +1,192 @@
 <!DOCTYPE html>
-<html lang="de" class="scroll-smooth">
+<html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>3DPrinter-Test.com – Unabhängiger 3D-Drucker Vergleich &amp; KI-Kaufberater 2026</title>
-  <meta name="description" content="Finde den perfekten 3D-Drucker 2026: Aktuelle Tests, Live-Preisvergleich, interaktiver Druckbett-Explorer und kostenlose KI-Kaufberatung per E-Mail." />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    .print-bed-grid {
-      background-image: linear-gradient(to right, rgba(56, 189, 248, 0.12) 1px, transparent 1px),
-                        linear-gradient(to bottom, rgba(56, 189, 248, 0.12) 1px, transparent 1px);
-      background-size: 28px 28px;
-    }
-    .hotspot-pulse {
-      animation: pulse-ring 2.2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
-    }
-    @keyframes pulse-ring {
-      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.6); }
-      70% { transform: scale(1); box-shadow: 0 0 0 12px rgba(56, 189, 248, 0); }
-      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3DPrinter-Test.com – Der richtige 3D-Drucker in 30 Sekunden</title>
+<meta name="description" content="Unabhängige 3D-Drucker-Tests 2026, geprüfte Preise und ein Kaufberater, der zu deinem Projekt passt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--alt:#f5f5f7;--ink:#1d1d1f;--mute:#6e6e73;--card:#fff;--line:#d2d2d7;--lnk:#0066cc;--blue:#0071e3;--m:#ff375f;--o:#ff9f0a;--y:#ffd60a;--t:#30d5c8;--b:#5e5ce6;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--alt:#111113;--ink:#f5f5f7;--mute:#a1a1a6;--card:#1c1c1e;--line:#3a3a3c;--lnk:#2997ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#000;--alt:#111113;--ink:#f5f5f7;--mute:#a1a1a6;--card:#1c1c1e;--line:#3a3a3c;--lnk:#2997ff;color-scheme:dark}
+.dk{--bg:#000;--alt:#000;--ink:#f5f5f7;--mute:#a1a1a6;--card:#1c1c1e;--line:#3a3a3c;--lnk:#2997ff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{background:#000;color:var(--ink);font:400 1.0625rem/1.5 -apple-system,"SF Pro Display",Inter,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#161617;z-index:10}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+a{color:inherit}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;height:48px;background:rgba(22,22,23,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);display:flex;align-items:center;justify-content:center;gap:clamp(14px,4vw,40px);padding:0 16px;font-size:.78rem;color:#e8e8ed}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}nav .lg{font-weight:700;opacity:1;font-size:.85rem}
+@media(max-width:640px){nav a.h{display:none}}
+.adv{background:#161617;color:#86868b;font-size:.72rem;text-align:center;padding:6px 16px}
+.sec{background:var(--bg);color:var(--ink);padding:104px 20px;text-align:center}
+.alt{background:var(--alt)}
+.in{max-width:1080px;margin:0 auto}
+h1{font-size:clamp(2.7rem,8.4vw,6.2rem);line-height:1.02;letter-spacing:-.045em;font-weight:700}
+h2{font-size:clamp(2rem,5.6vw,3.7rem);line-height:1.05;letter-spacing:-.035em;font-weight:700}
+.grad{background:linear-gradient(90deg,var(--m),var(--o),var(--y),var(--t));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(1.1rem,2.3vw,1.55rem);line-height:1.3;color:var(--mute);max-width:36ch;margin:20px auto 0;font-weight:500;letter-spacing:-.01em}
+.cta{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.pill{display:inline-block;background:var(--blue);color:#fff;border-radius:980px;padding:.78rem 1.5rem;font:500 1rem/1.2 inherit;text-decoration:none;border:0;cursor:pointer}
+.pill:hover{background:#0077ed}
+.pill.o{background:transparent;color:var(--lnk);box-shadow:inset 0 0 0 1px var(--lnk)}
+.pill.o:hover{background:rgba(0,113,227,.1)}
+.hero{padding-top:120px;padding-bottom:40px}
+.story{height:340vh;position:relative;background:#000;color:#f5f5f7}
+.pin{position:sticky;top:calc(env(safe-area-inset-top,0px) + 48px);height:calc(100svh - 48px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6vh;overflow:hidden;text-align:center;padding:0 20px}
+.pin h2{font-size:clamp(1.5rem,3.6vw,2.4rem);color:#a1a1a6}
+.cnt{font-size:clamp(3rem,10vw,6.5rem);font-weight:700;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.cnt small{font-size:.28em;color:#6e6e73;letter-spacing:0;font-weight:500}
+.obj{position:relative;width:min(46vw,300px,30svh);aspect-ratio:.8;margin:2svh 0}
+.vase,.fill{position:absolute;inset:0}
+.vase{clip-path:polygon(38% 100%,30% 86%,18% 62%,14% 40%,24% 22%,40% 12%,38% 4%,62% 4%,60% 12%,76% 22%,86% 40%,82% 62%,70% 86%,62% 100%);background:#1c1c1e}
+.fill{background:linear-gradient(0deg,var(--t),var(--b) 25%,var(--m) 55%,var(--o) 80%,var(--y));clip-path:inset(calc((1 - var(--p,0))*100%) 0 0 0)}
+.fill::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 4px,rgba(0,0,0,.32) 4px 5px)}
+.noz{position:absolute;left:-14%;right:-14%;height:3px;border-radius:2px;background:#fff;top:calc((1 - var(--p,0))*100%);box-shadow:0 0 22px 4px var(--o)}
+.plt{position:absolute;left:-34%;right:-34%;bottom:-10px;height:10px;border-radius:5px;background:#3a3a3c}
+#cap{font-size:clamp(1.1rem,2.6vw,1.6rem);font-weight:600;letter-spacing:-.02em;min-height:1.6em}
+.mute{color:var(--mute)}
+.seg{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:4px;background:rgba(120,120,128,.16);padding:4px;border-radius:980px;margin:32px 0 16px}
+.seg button{background:transparent;color:var(--ink);border:0;border-radius:980px;padding:.5rem 1.05rem;font:500 .9rem inherit;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.rng{display:flex;align-items:center;justify-content:center;gap:12px;font-size:.9rem;color:var(--mute)}
+.rng input{accent-color:var(--blue);width:min(220px,50vw)}.rng output{min-width:5.5ch;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums;text-align:left}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:36px max(20px,calc((100vw - 1080px)/2)) 40px;scroll-padding-left:max(20px,calc((100vw - 1080px)/2));scrollbar-width:none;text-align:left}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 min(84vw,340px);scroll-snap-align:start;background:var(--card);border-radius:28px;padding:28px;min-height:540px;display:flex;flex-direction:column;box-shadow:0 0 0 2px transparent;transition:box-shadow .3s}
+.card.on{box-shadow:0 0 0 3px var(--blue)}
+.v{height:190px;display:grid;place-items:center}
+.sh{position:relative;width:120px;height:150px;background:linear-gradient(0deg,var(--c1),var(--c2));clip-path:var(--shape)}
+.sh::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 4px,rgba(0,0,0,.25) 4px 5px)}
+.bd{color:var(--lnk);font-size:.8rem;font-weight:600;margin-top:10px}
+.card h3{font-size:1.65rem;line-height:1.1;letter-spacing:-.025em;margin:4px 0 8px}
+.hl{color:var(--mute);font-size:.95rem;line-height:1.4}
+.sp{font-size:.85rem;color:var(--mute);margin:14px 0;line-height:1.55}
+.pr{margin-top:auto;padding-top:12px;font-size:1.35rem}.pr b{font-weight:700;font-variant-numeric:tabular-nums}.pr s{color:var(--mute);font-size:.95rem}.pr span{display:block;font-size:.8rem;color:var(--mute);margin-bottom:12px}
+.card .pill{text-align:center}
+#qz{max-width:760px;margin:0 auto;min-height:340px}
+.opts{display:grid;gap:12px;margin-top:36px}
+@media(min-width:700px){.opts.c3{grid-template-columns:repeat(3,1fr)}.opts.c2{grid-template-columns:1fr 1fr}}
+.opt{background:var(--alt);color:var(--ink);border:2px solid transparent;border-radius:22px;padding:26px 18px;font:600 1.05rem/1.3 inherit;cursor:pointer;letter-spacing:-.01em}
+.opt:hover{border-color:var(--blue)}
+.fm{display:grid;gap:14px;margin-top:32px;text-align:left}
+.fm label{font-size:.88rem;font-weight:600}
+.fm select,.fm input,.fm textarea{width:100%;margin-top:6px;background:var(--alt);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;font:inherit;font-size:1rem}
+.fine{font-size:.78rem;color:var(--mute);font-weight:400;margin-top:4px}
+.res h2{margin:6px 0 10px}.res .big{font-size:1.6rem;font-weight:600}.res p{color:var(--mute);margin:10px auto;max-width:52ch}
+footer{background:var(--alt);color:var(--mute);font-size:.78rem;padding:24px 20px 32px}
+footer .in{text-align:left;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;border-top:1px solid var(--line);padding-top:18px}
+footer p{max-width:70ch;margin-bottom:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+<body>
+<p class="adv">Werbung: Unsere Tests sind unabhängig. Links zu Shops sind teilweise Affiliate-Links. Bei einem Kauf erhalten wir eine Provision, für dich bleibt der Preis gleich.</p>
+<nav aria-label="Hauptmenü"><a class="lg" href="#top">3DPrinter-Test</a><a class="h" href="#story">Druck</a><a class="h" href="#modelle">Modelle</a><a class="h" href="#schulen">Schulen</a><a href="#quiz">Kaufberater</a></nav>
 
-  <!-- Affiliate-Transparenz-Banner -->
-  <div class="bg-slate-900 border-b border-slate-800 text-xs text-slate-400 py-2 px-4 text-center">
-    Werbung / Transparenz: Unsere Tests sind unabhängig. Links zu Shops sind teilweise Affiliate-Links – bei einem Kauf erhalten wir eine Provision, für dich bleibt der Preis gleich.
+<main id="top">
+<section class="sec dk hero"><div class="in">
+  <h1>Der richtige 3D-Drucker.<br><span class="grad">In 30 Sekunden.</span></h1>
+  <p class="lead">Unabhängige Tests, geprüfte Preise und ein Kaufberater, der zu deinem Projekt passt.</p>
+  <p class="cta"><a class="pill" href="#quiz">Kaufberater starten</a><a class="pill o" href="#modelle">Alle Modelle ansehen</a></p>
+</div></section>
+
+<div class="story" id="story"><div class="pin">
+  <h2>Schicht für Schicht.</h2>
+  <p class="cnt"><span id="cnt">000</span><small> / 240</small></p>
+  <div class="obj"><div class="vase"><div class="fill"></div></div><i class="noz"></i><i class="plt"></i></div>
+  <p id="cap" aria-live="off"></p>
+</div></div>
+
+<section class="sec alt" id="modelle" style="padding-bottom:40px"><div class="in">
+  <h2>Top-9 im Vergleich 2026.</h2>
+  <p class="lead">Welcher 3D-Drucker passt wirklich zu deinen Projekten? Automatisch geprüfte Preise und Verfügbarkeit.</p>
+  <div class="seg" id="tabs" role="group" aria-label="Kategorie">
+    <button data-cat="alle" aria-pressed="true">Alle</button><button data-cat="einsteiger" aria-pressed="false">Einsteiger</button><button data-cat="mehrfarbig" aria-pressed="false">Mehrfarbig</button><button data-cat="profi" aria-pressed="false">Profi</button><button data-cat="resin" aria-pressed="false">Resin</button>
   </div>
+  <label class="rng">Höchstpreis <input id="bud" type="range" min="200" max="1000" step="50" value="1000"><output id="bl">1.000 €</output></label>
+</div>
+<div class="rail" id="rail" tabindex="0" aria-label="Drucker-Modelle"></div></section>
 
-  <!-- Navigation -->
-  <header class="sticky top-0 z-40 bg-slate-950/90 backdrop-blur border-b border-slate-800">
-    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-2 font-bold text-lg tracking-tight">
-        <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-sky-500 text-slate-950 font-black">3D</span>
-        <span>3DPrinter-Test<span class="text-sky-400">.com</span></span>
-      </a>
-      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
-        <a href="#explorer" class="hover:text-sky-400 transition">Druckbett-Explorer</a>
-        <a href="#vergleich" class="hover:text-sky-400 transition">Top-9 Vergleich</a>
-        <a href="#quiz" class="hover:text-sky-400 transition">KI-Kaufberater</a>
-        <a href="#schulen" class="hover:text-sky-400 transition">Für Schulen</a>
-      </nav>
-      <a href="#quiz" class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm px-4 py-2 rounded-lg transition">
-        Drucker finden
-      </a>
-    </div>
-  </header>
+<section class="sec" id="quiz"><div id="qz" aria-live="polite"></div></section>
 
-  <!-- Hero + Interaktiver Druckbett-Explorer -->
-  <section id="explorer" class="relative overflow-hidden py-14 md:py-20 border-b border-slate-800">
-    <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-10 items-center">
-      <div>
-        <span class="inline-block text-xs font-semibold uppercase tracking-wider text-sky-400 bg-sky-500/10 border border-sky-500/20 px-3 py-1 rounded-full mb-4">
-          Aktualisiert: November 2026
-        </span>
-        <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight leading-tight mb-4">
-          Welcher 3D-Drucker passt wirklich zu deinen Projekten?
-        </h1>
-        <p class="text-slate-300 text-lg mb-6">
-          Kein Datenblatt-Dschungel: Wähle rechts auf dem interaktiven Druckbett ein Projekt aus oder starte unseren kostenlosen KI-Kaufberater für eine persönliche Empfehlung.
-        </p>
-        <div class="flex flex-wrap gap-3">
-          <a href="#quiz" class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold px-6 py-3 rounded-xl transition">
-            KI-Kaufberatung starten (30 Sek.)
-          </a>
-          <a href="#vergleich" class="bg-slate-800 hover:bg-slate-700 text-slate-100 font-semibold px-6 py-3 rounded-xl border border-slate-700 transition">
-            Direkt zur Top-9 Tabelle
-          </a>
-        </div>
-      </div>
+<section class="sec dk" id="schulen"><div class="in">
+  <h2>3D-Druck im Unterricht.</h2>
+  <p class="lead">Kostenloses, werbefreies Starter-Paket für Schulen: Arbeitsblätter, Sicherheits-Checklisten und fertige STL-Übungsprojekte für MINT, Physik und Technik. Zur freien Verwendung und Verlinkung.</p>
+  <p class="cta"><a class="pill" href="mailto:info@3dprinter-test.com?subject=Kostenloses%20Schul-Paket%203D-Druck">Schul-Paket anfordern</a></p>
+</div></section>
+</main>
 
-      <!-- Interaktives Druckbett -->
-      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-2xl">
-        <div class="flex items-center justify-between mb-3 text-xs text-slate-400">
-          <span class="font-semibold text-slate-200">Interaktives Druckbett (256 × 256 mm)</span>
-          <span>Klicke ein Projekt an →</span>
-        </div>
-        <div class="relative h-72 rounded-xl bg-slate-950 border border-slate-700 print-bed-grid overflow-hidden">
-          <!-- Hotspots -->
-          <button onclick="highlightPrinter('bambu-a1-mini')" class="hotspot-pulse absolute top-10 left-10 bg-sky-500/20 hover:bg-sky-500/40 border border-sky-400 text-sky-200 text-xs font-semibold px-3 py-1.5 rounded-lg transition">
-            🧩 Einsteiger &amp; Gadgets
-          </button>
-          <button onclick="highlightPrinter('bambu-a1')" class="hotspot-pulse absolute top-12 right-8 bg-emerald-500/20 hover:bg-emerald-500/40 border border-emerald-400 text-emerald-200 text-xs font-semibold px-3 py-1.5 rounded-lg transition">
-            🎨 Mehrfarb-Figuren
-          </button>
-          <button onclick="highlightPrinter('bambu-p1s')" class="hotspot-pulse absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-amber-500/20 hover:bg-amber-500/40 border border-amber-400 text-amber-200 text-xs font-semibold px-3 py-1.5 rounded-lg transition">
-            ⚙️ Stabile Ersatzteile (ABS)
-          </button>
-          <button onclick="highlightPrinter('elegoo-saturn-4-ultra')" class="hotspot-pulse absolute bottom-10 left-10 bg-purple-500/20 hover:bg-purple-500/40 border border-purple-400 text-purple-200 text-xs font-semibold px-3 py-1.5 rounded-lg transition">
-            🐉 Tabletop-Miniaturen (12K)
-          </button>
-          <button onclick="highlightPrinter('prusa-mk4s')" class="hotspot-pulse absolute bottom-10 right-8 bg-rose-500/20 hover:bg-rose-500/40 border border-rose-400 text-rose-200 text-xs font-semibold px-3 py-1.5 rounded-lg transition">
-            🏫 Schule &amp; Dauerbetrieb
-          </button>
-        </div>
-        <p id="explorer-hint" class="mt-3 text-xs text-slate-400">
-          Tipp: Ein Klick springt direkt zum passenden Testsieger in der Vergleichstabelle.
-        </p>
-      </div>
-    </div>
-  </section>
+<footer><div class="in" style="display:block;border:0;padding:0"><p>* Affiliate-Link. Preise und Verfügbarkeit können sich ändern. Alle Angaben ohne Gewähr.</p>
+<div class="in" style="padding-top:18px;margin:0;max-width:none"><span>3DPrinter-Test.com · <a href="mailto:info@3dprinter-test.com">info@3dprinter-test.com</a></span><span><a href="impressum.html">Impressum</a> &nbsp; <a href="datenschutz.html">Datenschutz</a></span></div></div></footer>
 
-  <!-- Vergleichstabelle -->
-  <section id="vergleich" class="py-16 max-w-6xl mx-auto px-4">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-      <div>
-        <h2 class="text-2xl md:text-3xl font-bold mb-2">Top-9 3D-Drucker im Vergleich 2026</h2>
-        <p class="text-slate-400 text-sm">Automatisch geprüfte Preise &amp; Verfügbarkeit. Filtere nach Kategorie oder Budget.</p>
-      </div>
-      <div class="flex flex-wrap items-center gap-3">
-        <div class="flex gap-1.5 bg-slate-900 p-1 rounded-xl border border-slate-800 text-xs" id="category-tabs">
-          <button data-cat="alle" class="cat-btn bg-sky-500 text-slate-950 font-semibold px-3 py-1.5 rounded-lg">Alle</button>
-          <button data-cat="einsteiger" class="cat-btn text-slate-300 hover:text-white px-3 py-1.5 rounded-lg">Einsteiger</button>
-          <button data-cat="mehrfarbig" class="cat-btn text-slate-300 hover:text-white px-3 py-1.5 rounded-lg">Mehrfarbig</button>
-          <button data-cat="profi" class="cat-btn text-slate-300 hover:text-white px-3 py-1.5 rounded-lg">Profi</button>
-          <button data-cat="resin" class="cat-btn text-slate-300 hover:text-white px-3 py-1.5 rounded-lg">Resin</button>
-        </div>
-        <div class="flex items-center gap-2 bg-slate-900 px-3 py-1.5 rounded-xl border border-slate-800 text-xs">
-          <span class="text-slate-400">Max:</span>
-          <input id="budget-slider" type="range" min="200" max="1000" step="50" value="1000" class="w-24 accent-sky-500" />
-          <span id="budget-label" class="font-bold text-sky-400 w-14 text-right">1.000 €</span>
-        </div>
-      </div>
-    </div>
+<script>
+const P=[{"id":"bambu-a1-mini","name":"Bambu Lab A1 mini","category":"einsteiger","type":"FDM (Open)","build_volume":"180 × 180 × 180 mm","multicolor":true,"price":199,"old_price":249,"rating":4.9,"badge":"Preis-Leistungs-Sieger","status":"Auf Lager","highlight":"Extrem leise, in 15 Min. startklar, optional mit AMS lite (4 Farben).","affiliate_url":"https://3dprinter-test.com/#affiliate-bambu-a1-mini"},{"id":"bambu-a1","name":"Bambu Lab A1 Combo","category":"mehrfarbig","type":"FDM + AMS lite","build_volume":"256 × 256 × 256 mm","multicolor":true,"price":499,"old_price":559,"rating":4.9,"badge":"Bestseller 2026","status":"Auf Lager","highlight":"Großer Bauraum, vollautomatische Kalibrierung, ideal für Mehrfarbdruck.","affiliate_url":"https://3dprinter-test.com/#affiliate-bambu-a1"},{"id":"bambu-p1s","name":"Bambu Lab P1S Combo","category":"profi","type":"CoreXY (Geschlossen)","build_volume":"256 × 256 × 256 mm","multicolor":true,"price":849,"old_price":949,"rating":4.9,"badge":"Allrounder-Tipp","status":"Auf Lager","highlight":"Geschlossener Bauraum für ABS/ASA, rasend schnell, extrem zuverlässig.","affiliate_url":"https://3dprinter-test.com/#affiliate-bambu-p1s"},{"id":"creality-k1c","name":"Creality K1C","category":"profi","type":"CoreXY (Geschlossen)","build_volume":"220 × 220 × 250 mm","multicolor":false,"price":479,"old_price":559,"rating":4.6,"badge":"Carbon-Spezialist","status":"Auf Lager","highlight":"Speziell für Carbon-Filamente (PLA-CF/PETG-CF), KI-Kamera integriert.","affiliate_url":"https://3dprinter-test.com/#affiliate-creality-k1c"},{"id":"anycubic-kobra-3","name":"Anycubic Kobra 3 Combo","category":"mehrfarbig","type":"FDM + ACE Pro","build_volume":"250 × 250 × 260 mm","multicolor":true,"price":399,"old_price":479,"rating":4.5,"badge":"Aktive Filament-Trocknung","status":"Deal aktiv","highlight":"ACE Pro trocknet Filamente während des Drucks, starkes Preis-Leistungs-Verhältnis.","affiliate_url":"https://3dprinter-test.com/#affiliate-kobra-3"},{"id":"prusa-mk4s","name":"Prusa MK4S","category":"profi","type":"FDM (Open Source)","build_volume":"250 × 210 × 220 mm","multicolor":true,"price":799,"old_price":849,"rating":4.8,"badge":"Made in EU","status":"Auf Lager","highlight":"Langlebig, reparierbar, top Support, ideal für Schulen und Dauerbetrieb.","affiliate_url":"https://3dprinter-test.com/#affiliate-prusa-mk4s"},{"id":"elegoo-saturn-4-ultra","name":"Elegoo Saturn 4 Ultra","category":"resin","type":"MSLA Resin (12K)","build_volume":"218 × 122 × 220 mm","multicolor":false,"price":399,"old_price":449,"rating":4.8,"badge":"Resin-Testsieger","status":"Auf Lager","highlight":"12K-Auflösung und Tilt-Release-Technik für rasend schnelle Miniaturen.","affiliate_url":"https://3dprinter-test.com/#affiliate-saturn-4-ultra"},{"id":"elegoo-mars-5-ultra","name":"Elegoo Mars 5 Ultra","category":"resin","type":"MSLA Resin (9K)","build_volume":"153 × 77 × 165 mm","multicolor":false,"price":269,"old_price":299,"rating":4.7,"badge":"Resin-Einstieg","status":"Auf Lager","highlight":"Kompakt, automatisches Leveling, perfekt für Tabletop und Schmuck.","affiliate_url":"https://3dprinter-test.com/#affiliate-mars-5-ultra"},{"id":"flashforge-ad5m","name":"Flashforge Adventurer 5M","category":"einsteiger","type":"CoreXY (Offen)","build_volume":"220 × 220 × 220 mm","multicolor":false,"price":299,"old_price":349,"rating":4.6,"badge":"CoreXY unter 300 €","status":"Auf Lager","highlight":"Schneller CoreXY-Einstieg mit Schnellwechsel-Düse (3 Sekunden).","affiliate_url":"https://3dprinter-test.com/#affiliate-ad5m"}];
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nf=new Intl.NumberFormat('de-DE');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const S={einsteiger:'polygon(8% 100%,8% 62%,58% 18%,72% 32%,34% 62%,92% 62%,92% 100%)',mehrfarbig:'polygon(12% 100%,20% 42%,8% 8%,36% 24%,64% 24%,92% 8%,80% 42%,88% 100%)',profi:'polygon(0 100%,0 30%,28% 30%,28% 72%,100% 72%,100% 100%)',resin:'polygon(34% 100%,40% 66%,28% 56%,40% 46%,36% 30%,50% 8%,64% 30%,60% 46%,72% 56%,60% 66%,66% 100%)'};
+const C={einsteiger:['--t','--b'],mehrfarbig:['--m','--o'],profi:['--b','--m'],resin:['--y','--o']};
 
-    <div id="printer-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-  </section>
+/* Scroll-Druck */
+const sty=$('#story'),cnt=$('#cnt'),cap=$('#cap');
+const CP=['Einsteiger: In 15 Minuten startklar.','Mehrfarbig: Vier Filamente, ein Druck.','Resin: Details, die man kaum sieht.','Fertig. Jetzt dein Modell finden.'];
+function upd(){
+  const r=sty.getBoundingClientRect();
+  const p=still?1:Math.min(1,Math.max(0,(48-r.top)/(r.height-innerHeight+48)));
+  sty.style.setProperty('--p',p);
+  cnt.textContent=String(Math.round(p*240)).padStart(3,'0');
+  cap.textContent=CP[p>=1?3:Math.min(2,Math.floor(p*3))];
+}
+addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});addEventListener('resize',upd);upd();
 
-  <!-- KI-Kaufberatungs-Quiz -->
-  <section id="quiz" class="py-16 bg-slate-900/60 border-y border-slate-800">
-    <div class="max-w-3xl mx-auto px-4">
-      <div class="text-center mb-8">
-        <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Kostenlose KI-Kaufberatung</span>
-        <h2 class="text-2xl md:text-3xl font-bold mt-2 mb-2">In 30 Sekunden zur persönlichen Empfehlung</h2>
-        <p class="text-slate-400 text-sm">Beantworte 4 kurze Fragen – du erhältst sofort deine Auswertung und auf Wunsch die ausführliche Beratung per E-Mail.</p>
-      </div>
+/* Modelle */
+let cat='alle',max=1000,hl=null;
+function render(){
+  const l=P.filter(p=>(cat==='alle'||p.category===cat)&&p.price<=max);
+  $('#rail').innerHTML=l.length?l.map(p=>`<article class="card${hl===p.id?' on':''}" id="card-${p.id}" style="--shape:${S[p.category]};--c1:var(${C[p.category][0]});--c2:var(${C[p.category][1]})"><div class="v"><i class="sh"></i></div><span class="bd">${p.badge}</span><h3>${p.name}</h3><p class="hl">${p.highlight}</p><p class="sp">${p.type}<br>Bauraum ${p.build_volume}<br>Bewertung ${String(p.rating).replace('.',',')} von 5</p><div class="pr"><b>${p.price} €</b> <s>${p.old_price} €</s><span>${p.status}</span></div><a class="pill" href="${p.affiliate_url}" target="_blank" rel="nofollow sponsored noopener">Zum Angebot*</a></article>`).join(''):'<p class="lead" style="margin:0">Keine Treffer. Erhöhe den Höchstpreis oder wähle „Alle“.</p>';
+}
+$('#tabs').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;cat=b.dataset.cat;hl=null;$$('#tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()};
+$('#bud').oninput=e=>{max=+e.target.value;$('#bl').textContent=nf.format(max)+' €';render()};
+render();
 
-      <form id="advisor-form" class="bg-slate-950 border border-slate-800 rounded-2xl p-6 md:p-8 space-y-5 shadow-xl">
-        <div class="grid md:grid-cols-2 gap-5">
-          <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-2">1. Deine Erfahrung</label>
-            <select id="q-exp" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm">
-              <option value="einsteiger">Kompletter Einsteiger (Soll einfach laufen)</option>
-              <option value="fortgeschritten">Fortgeschritten (Technik &amp; Speed wichtig)</option>
-              <option value="miniaturen">Fokus auf extreme Details / Miniaturen</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-2">2. Dein maximales Budget</label>
-            <select id="q-budget" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm">
-              <option value="300">Bis 300 €</option>
-              <option value="550" selected>Bis 550 €</option>
-              <option value="1000">Bis 1.000 €</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-2">3. Mehrfarbdruck gewünscht?</label>
-            <select id="q-color" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm">
-              <option value="ja">Ja, unbedingt mehrfarbig drucken</option>
-              <option value="egal">Nice-to-have / Einfarbig reicht</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-2">4. Sprache für E-Mail-Beratung</label>
-            <select id="q-lang" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm">
-              <option value="de">Deutsch</option>
-              <option value="en">English</option>
-              <option value="fr">Français</option>
-              <option value="it">Italiano</option>
-            </select>
-          </div>
-        </div>
-
-        <div>
-          <label class="block text-xs font-semibold text-slate-300 mb-2">Was möchtest du genau drucken? (Optionaler Freitext)</label>
-          <textarea id="q-notes" rows="2" placeholder="z. B. Ersatzteile fürs Wohnmobil, Geschenke für Kinder, leise im Arbeitszimmer..." class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm"></textarea>
-        </div>
-
-        <div>
-          <label class="block text-xs font-semibold text-slate-300 mb-2">Wohin dürfen wir deine ausführliche Empfehlung senden? (Optional)</label>
-          <input id="q-email" type="email" placeholder="deine@email.de" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm" />
-          <p class="text-[11px] text-slate-500 mt-1">Kein Spam. Deine Daten werden nur für diese Beratung genutzt (<a href="datenschutz.html" class="underline hover:text-slate-300">Datenschutz</a>).</p>
-        </div>
-
-        <button type="submit" class="w-full bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold py-3 rounded-xl transition">
-          Persönliche Empfehlung berechnen
-        </button>
-      </form>
-
-      <!-- Ergebnisbox -->
-      <div id="quiz-result" class="hidden mt-6 bg-slate-950 border border-sky-500/40 rounded-2xl p-6"></div>
-    </div>
-  </section>
-
-  <!-- Linkbait-Bereich für Schulen & Lehrer -->
-  <section id="schulen" class="py-16 max-w-6xl mx-auto px-4">
-    <div class="bg-gradient-to-br from-slate-900 to-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 flex flex-col md:flex-row items-center justify-between gap-8">
-      <div class="max-w-2xl">
-        <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Kostenloses Bildungsprojekt (Werbefrei)</span>
-        <h2 class="text-2xl md:text-3xl font-bold mt-2 mb-3">3D-Druck im Unterricht: Kostenloses Starter-Paket für Schulen</h2>
-        <p class="text-slate-300 text-sm leading-relaxed">
-          Wir stellen Lehrkräften, AGs und Makerspaces kostenlose Arbeitsblätter, Sicherheits-Checklisten und fertige STL-Übungsprojekte (MINT, Physik, Technik) zur freien Verwendung und Verlinkung zur Verfügung.
-        </p>
-      </div>
-      <div class="shrink-0">
-        <a href="mailto:info@3dprinter-test.com?subject=Kostenloses%20Schul-Paket%203D-Druck" class="inline-block bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-6 py-3 rounded-xl transition">
-          Schul-Paket anfordern
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="border-t border-slate-800 py-10 text-sm text-slate-400">
-    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
-      <div>
-        <span class="font-bold text-slate-200">3DPrinter-Test.com</span> · Kontakt: <a href="mailto:info@3dprinter-test.com" class="hover:text-sky-400">info@3dprinter-test.com</a>
-      </div>
-      <div class="flex gap-6">
-        <a href="impressum.html" class="hover:text-white transition">Impressum</a>
-        <a href="datenschutz.html" class="hover:text-white transition">Datenschutz</a>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    const PRODUCTS = [{"id": "bambu-a1-mini", "name": "Bambu Lab A1 mini", "category": "einsteiger", "type": "FDM (Open)", "build_volume": "180 × 180 × 180 mm", "multicolor": true, "price": 199, "old_price": 249, "rating": 4.9, "badge": "Preis-Leistungs-Sieger", "status": "Auf Lager", "highlight": "Extrem leise, in 15 Min. startklar, optional mit AMS lite (4 Farben).", "affiliate_url": "https://3dprinter-test.com/#affiliate-bambu-a1-mini"}, {"id": "bambu-a1", "name": "Bambu Lab A1 Combo", "category": "mehrfarbig", "type": "FDM + AMS lite", "build_volume": "256 × 256 × 256 mm", "multicolor": true, "price": 499, "old_price": 559, "rating": 4.9, "badge": "Bestseller 2026", "status": "Auf Lager", "highlight": "Großer Bauraum, vollautomatische Kalibrierung, ideal für Mehrfarbdruck.", "affiliate_url": "https://3dprinter-test.com/#affiliate-bambu-a1"}, {"id": "bambu-p1s", "name": "Bambu Lab P1S Combo", "category": "profi", "type": "CoreXY (Geschlossen)", "build_volume": "256 × 256 × 256 mm", "multicolor": true, "price": 849, "old_price": 949, "rating": 4.9, "badge": "Allrounder-Tipp", "status": "Auf Lager", "highlight": "Geschlossener Bauraum für ABS/ASA, rasend schnell, extrem zuverlässig.", "affiliate_url": "https://3dprinter-test.com/#affiliate-bambu-p1s"}, {"id": "creality-k1c", "name": "Creality K1C", "category": "profi", "type": "CoreXY (Geschlossen)", "build_volume": "220 × 220 × 250 mm", "multicolor": false, "price": 479, "old_price": 559, "rating": 4.6, "badge": "Carbon-Spezialist", "status": "Auf Lager", "highlight": "Speziell für Carbon-Filamente (PLA-CF/PETG-CF), KI-Kamera integriert.", "affiliate_url": "https://3dprinter-test.com/#affiliate-creality-k1c"}, {"id": "anycubic-kobra-3", "name": "Anycubic Kobra 3 Combo", "category": "mehrfarbig", "type": "FDM + ACE Pro", "build_volume": "250 × 250 × 260 mm", "multicolor": true, "price": 399, "old_price": 479, "rating": 4.5, "badge": "Aktive Filament-Trocknung", "status": "Deal aktiv", "highlight": "ACE Pro trocknet Filamente während des Drucks – starkes Preis-Leistungs-Verhältnis.", "affiliate_url": "https://3dprinter-test.com/#affiliate-kobra-3"}, {"id": "prusa-mk4s", "name": "Prusa MK4S", "category": "profi", "type": "FDM (Open Source)", "build_volume": "250 × 210 × 220 mm", "multicolor": true, "price": 799, "old_price": 849, "rating": 4.8, "badge": "Made in EU", "status": "Auf Lager", "highlight": "Langlebig, reparierbar, top Support – ideal für Schulen und Dauerbetrieb.", "affiliate_url": "https://3dprinter-test.com/#affiliate-prusa-mk4s"}, {"id": "elegoo-saturn-4-ultra", "name": "Elegoo Saturn 4 Ultra", "category": "resin", "type": "MSLA Resin (12K)", "build_volume": "218 × 122 × 220 mm", "multicolor": false, "price": 399, "old_price": 449, "rating": 4.8, "badge": "Resin-Testsieger", "status": "Auf Lager", "highlight": "12K-Auflösung und Tilt-Release-Technik für rasend schnelle Miniaturen.", "affiliate_url": "https://3dprinter-test.com/#affiliate-saturn-4-ultra"}, {"id": "elegoo-mars-5-ultra", "name": "Elegoo Mars 5 Ultra", "category": "resin", "type": "MSLA Resin (9K)", "build_volume": "153 × 77 × 165 mm", "multicolor": false, "price": 269, "old_price": 299, "rating": 4.7, "badge": "Resin-Einstieg", "status": "Auf Lager", "highlight": "Kompakt, automatisches Leveling, perfekt für Tabletop & Schmuck.", "affiliate_url": "https://3dprinter-test.com/#affiliate-mars-5-ultra"}, {"id": "flashforge-ad5m", "name": "Flashforge Adventurer 5M", "category": "einsteiger", "type": "CoreXY (Offen)", "build_volume": "220 × 220 × 220 mm", "multicolor": false, "price": 299, "old_price": 349, "rating": 4.6, "badge": "CoreXY unter 300 €", "status": "Auf Lager", "highlight": "Schneller CoreXY-Einstieg mit Schnellwechsel-Düse (3 Sekunden).", "affiliate_url": "https://3dprinter-test.com/#affiliate-ad5m"}];
-
-    let activeCat = 'alle';
-    let maxBudget = 1000;
-
-    function renderPrinters(highlightId = null) {
-      const grid = document.getElementById('printer-grid');
-      const filtered = PRODUCTS.filter(p => (activeCat === 'alle' || p.category === activeCat) && p.price <= maxBudget);
-      grid.innerHTML = filtered.map(p => `
-        <article id="card-${p.id}" class="bg-slate-900 border ${highlightId === p.id ? 'border-sky-400 ring-2 ring-sky-400/40' : 'border-slate-800'} rounded-2xl p-5 flex flex-col justify-between transition">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="text-[11px] font-semibold bg-sky-500/15 text-sky-300 px-2.5 py-1 rounded-full">${p.badge}</span>
-              <span class="text-xs text-emerald-400 font-medium">● ${p.status}</span>
-            </div>
-            <h3 class="text-lg font-bold text-white mb-1">${p.name}</h3>
-            <p class="text-xs text-slate-400 mb-3">${p.type} · ${p.build_volume} · ★ ${p.rating}</p>
-            <p class="text-sm text-slate-300 mb-4">${p.highlight}</p>
-          </div>
-          <div class="pt-4 border-t border-slate-800 flex items-center justify-between">
-            <div>
-              <span class="text-xs text-slate-500 line-through mr-1.5">${p.old_price} €</span>
-              <span class="text-xl font-extrabold text-white">${p.price} €</span>
-            </div>
-            <a href="${p.affiliate_url}" target="_blank" rel="nofollow sponsored noopener" class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-xs px-4 py-2 rounded-lg transition">
-              Zum Angebot* →
-            </a>
-          </div>
-        </article>
-      `).join('');
+/* Kaufberater */
+const Q=[
+ {k:'exp',q:'Wie viel Erfahrung hast du?',c:3,o:[['einsteiger','Einsteiger, es soll einfach laufen'],['fortgeschritten','Fortgeschritten, Technik und Speed zählen'],['miniaturen','Extreme Details und Miniaturen']]},
+ {k:'b',q:'Wie hoch ist dein Budget?',c:3,o:[[300,'Bis 300 €'],[550,'Bis 550 €'],[1000,'Bis 1.000 €']]},
+ {k:'col',q:'Möchtest du mehrfarbig drucken?',c:2,o:[['ja','Ja, unbedingt'],['egal','Einfarbig reicht']]}
+];
+let st={},qi=0;
+function qz(){
+  const el=$('#qz');
+  if(qi<Q.length){
+    const x=Q[qi];
+    el.innerHTML=`<p class="mute">Kaufberater · Frage ${qi+1} von 4</p><h2>${x.q}</h2><div class="opts c${x.c}">${x.o.map(o=>`<button class="opt" data-v="${o[0]}">${o[1]}</button>`).join('')}</div>`;
+    el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st[x.k]=b.dataset.v;qi++;qz()});
+  }else if(qi===Q.length){
+    el.innerHTML=`<p class="mute">Kaufberater · Frage 4 von 4</p><h2>Noch etwas, das wir wissen sollten?</h2><form class="fm" id="fm"><div><label for="n">Was möchtest du drucken? (optional)</label><textarea id="n" rows="2" placeholder="z. B. Ersatzteile fürs Wohnmobil, Geschenke für Kinder, leise im Arbeitszimmer"></textarea></div><div><label for="l">Sprache der E-Mail-Beratung</label><select id="l"><option>Deutsch</option><option>English</option><option>Français</option><option>Italiano</option></select></div><div><label for="e">E-Mail für die ausführliche Empfehlung (optional)</label><input id="e" type="email" placeholder="deine@email.de"><p class="fine">Kein Spam. Deine Daten werden nur für diese Beratung genutzt (<a href="datenschutz.html">Datenschutz</a>).</p></div><div style="text-align:center"><button class="pill" type="submit">Empfehlung anzeigen</button></div></form>`;
+    $('#fm').onsubmit=e=>{e.preventDefault();st.n=$('#n').value.trim();st.e=$('#e').value.trim();qi++;qz()};
+  }else{
+    const b=+st.b;
+    let pool=P.filter(p=>p.price<=b);
+    if(st.exp==='miniaturen')pool=pool.filter(p=>p.category==='resin');
+    else{
+      if(st.col==='ja')pool=pool.filter(p=>p.multicolor);
+      if(st.exp==='einsteiger'){const s=pool.filter(p=>p.category!=='profi');if(s.length)pool=s}
     }
-
-    function highlightPrinter(id) {
-      activeCat = 'alle';
-      maxBudget = 1000;
-      document.getElementById('budget-slider').value = 1000;
-      document.getElementById('budget-label').textContent = '1.000 €';
-      renderPrinters(id);
-      const el = document.getElementById('card-' + id);
-      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
-
-    document.querySelectorAll('.cat-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.cat-btn').forEach(b => b.className = 'cat-btn text-slate-300 hover:text-white px-3 py-1.5 rounded-lg');
-        btn.className = 'cat-btn bg-sky-500 text-slate-950 font-semibold px-3 py-1.5 rounded-lg';
-        activeCat = btn.dataset.cat;
-        renderPrinters();
-      });
-    });
-
-    document.getElementById('budget-slider').addEventListener('input', (e) => {
-      maxBudget = Number(e.target.value);
-      document.getElementById('budget-label').textContent = maxBudget.toLocaleString('de-DE') + ' €';
-      renderPrinters();
-    });
-
-    document.getElementById('advisor-form').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const exp = document.getElementById('q-exp').value;
-      const budget = Number(document.getElementById('q-budget').value);
-      const color = document.getElementById('q-color').value;
-      const notes = document.getElementById('q-notes').value.trim();
-
-      let match = PRODUCTS.find(p => p.price <= budget && (exp === 'miniaturen' ? p.category === 'resin' : (color === 'ja' ? p.multicolor : true))) || PRODUCTS[0];
-
-      const res = document.getElementById('quiz-result');
-      res.classList.remove('hidden');
-      res.innerHTML = `
-        <div class="text-xs font-semibold text-sky-400 uppercase mb-1">Deine persönliche Empfehlung</div>
-        <h3 class="text-xl font-bold text-white mb-2">${match.name} (${match.price} €)</h3>
-        <p class="text-sm text-slate-300 mb-4">${match.highlight} ${notes ? 'Berücksichtigt: „' + notes + '“.' : ''}</p>
-        <a href="${match.affiliate_url}" target="_blank" rel="nofollow sponsored noopener" class="inline-block bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm px-5 py-2.5 rounded-xl transition">
-          Aktuelles Angebot prüfen* →
-        </a>
-      `;
-      res.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    });
-
-    renderPrinters();
-  </script>
+    pool.sort((a,c)=>c.rating-a.rating||a.price-c.price);
+    const m=pool[0]||[...P].sort((a,c)=>a.price-c.price)[0];
+    el.innerHTML=`<div class="res"><p class="mute">Deine Empfehlung</p><h2><span class="grad">${m.name}</span></h2><p class="big">${m.price} €</p><p>${m.highlight}${m.price>b?' Mit deinen Wünschen reicht das Budget für kein Modell. Das ist das günstigste im Test.':''}${st.n?' Berücksichtigt: „'+esc(st.n)+'“.':''}</p>${st.e?'<p class="fine">Der E-Mail-Versand ist in dieser Version noch nicht angeschlossen.</p>':''}<p class="cta"><a class="pill" href="${m.affiliate_url}" target="_blank" rel="nofollow sponsored noopener">Aktuelles Angebot prüfen*</a><button class="pill o" id="rs">Neu starten</button></p></div>`;
+    $('#rs').onclick=()=>{st={};qi=0;qz()};
+  }
+}
+qz();
+</script>
 </body>
 </html>

@@ -12,7 +12,7 @@
     "badge": "Preis-Leistungs-Sieger",
     "status": "Auf Lager",
     "highlight": "Extrem leise, in 15 Min. startklar, optional mit AMS lite (4 Farben).",
-    "affiliate_url": "https://3dprinter-test.com/#affiliate-bambu-a1-mini"
+    "affiliate_url": "https://eu.store.bambulab.com/de/products/a1-mini"
   },
   {
     "id": "bambu-a1",
@@ -27,7 +27,7 @@
     "badge": "Bestseller 2026",
     "status": "Auf Lager",
     "highlight": "Großer Bauraum, vollautomatische Kalibrierung, ideal für Mehrfarbdruck.",
-    "affiliate_url": "https://3dprinter-test.com/#affiliate-bambu-a1"
+    "affiliate_url": "https://eu.store.bambulab.com/de/products/a1"
   },
   {
     "id": "bambu-p1s",
@@ -42,7 +42,7 @@
     "badge": "Allrounder-Tipp",
     "status": "Auf Lager",
     "highlight": "Geschlossener Bauraum für ABS/ASA, rasend schnell, extrem zuverlässig.",
-    "affiliate_url": "https://3dprinter-test.com/#affiliate-bambu-p1s"
+    "affiliate_url": "https://eu.store.bambulab.com/de/products/p1s"
   },
   {
     "id": "creality-k1c",
@@ -57,7 +57,7 @@
     "badge": "Carbon-Spezialist",
     "status": "Auf Lager",
     "highlight": "Speziell für Carbon-Filamente (PLA-CF/PETG-CF), KI-Kamera integriert.",
-    "affiliate_url": "https://3dprinter-test.com/#affiliate-creality-k1c"
+    "affiliate_url": "https://store.creality.com/eu/products/k1c-3d-printer"
   },
   {
     "id": "anycubic-kobra-3",
@@ -72,7 +72,7 @@
     "badge": "Aktive Filament-Trocknung",
     "status": "Deal aktiv",
     "highlight": "ACE Pro trocknet Filamente während des Drucks – starkes Preis-Leistungs-Verhältnis.",
-    "affiliate_url": "https://3dprinter-test.com/#affiliate-kobra-3"
+    "affiliate_url": "https://de.anycubic.com/collections/combo-offers"
   },
   {
     "id": "prusa-mk4s",
@@ -87,7 +87,7 @@
     "badge": "Made in EU",
     "status": "Auf Lager",
     "highlight": "Langlebig, reparierbar, top Support – ideal für Schulen und Dauerbetrieb.",
-    "affiliate_url": "https://3dprinter-test.com/#affiliate-prusa-mk4s"
+    "affiliate_url": "https://www.prusa3d.com/de/produkt/original-prusa-mk4s-3d-drucker-5/"
   },
   {
     "id": "elegoo-saturn-4-ultra",
@@ -102,7 +102,7 @@
     "badge": "Resin-Testsieger",
     "status": "Auf Lager",
     "highlight": "12K-Auflösung und Tilt-Release-Technik für rasend schnelle Miniaturen.",
-    "affiliate_url": "https://3dprinter-test.com/#affiliate-saturn-4-ultra"
+    "affiliate_url": "https://de.elegoo.com/pages/elegoo-saturn-4-ultra"
   },
   {
     "id": "elegoo-mars-5-ultra",
@@ -117,7 +117,7 @@
     "badge": "Resin-Einstieg",
     "status": "Auf Lager",
     "highlight": "Kompakt, automatisches Leveling, perfekt für Tabletop & Schmuck.",
-    "affiliate_url": "https://3dprinter-test.com/#affiliate-mars-5-ultra"
+    "affiliate_url": "https://de.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer"
   },
   {
     "id": "flashforge-ad5m",
@@ -132,6 +132,6 @@
     "badge": "CoreXY unter 300 €",
     "status": "Auf Lager",
     "highlight": "Schneller CoreXY-Einstieg mit Schnellwechsel-Düse (3 Sekunden).",
-    "affiliate_url": "https://3dprinter-test.com/#affiliate-ad5m"
+    "affiliate_url": "https://eu.flashforge.com/products/adventurer-5m-3d-printer"
   }
 ]

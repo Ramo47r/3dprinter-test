@@ -57,22 +57,22 @@
     "badge": "Carbon-Spezialist",
     "status": "Auf Lager",
     "highlight": "Speziell für Carbon-Filamente (PLA-CF/PETG-CF), KI-Kamera integriert.",
-    "affiliate_url": "https://store.creality.com/eu/products/k1c-3d-printer"
+    "affiliate_url": "https://www.amazon.de/dp/B0CWTYDNR9?tag=3dprintertest-21"
   },
   {
-    "id": "anycubic-kobra-3",
-    "name": "Anycubic Kobra 3 Combo",
+    "id": "anycubic-kobra-x",
+    "name": "Anycubic Kobra X",
     "category": "mehrfarbig",
-    "type": "FDM + ACE Pro",
+    "type": "FDM (Mehrfarbig)",
     "build_volume": "250 × 250 × 260 mm",
     "multicolor": true,
-    "price": 399,
-    "old_price": 479,
-    "rating": 4.5,
-    "badge": "Aktive Filament-Trocknung",
-    "status": "Deal aktiv",
-    "highlight": "ACE Pro trocknet Filamente während des Drucks – starkes Preis-Leistungs-Verhältnis.",
-    "affiliate_url": "https://de.anycubic.com/collections/combo-offers"
+    "price": 359,
+    "old_price": null,
+    "rating": 4.4,
+    "badge": "Mehrfarb-Preis-Tipp",
+    "status": "Auf Lager",
+    "highlight": "300 °C Hotend, Mehrfarbdruck und adaptive Extrusionskraft zum starken Preis.",
+    "affiliate_url": "https://www.amazon.de/dp/B0GQ98Z7HM?tag=3dprintertest-21"
   },
   {
     "id": "prusa-mk4s",
@@ -102,7 +102,7 @@
     "badge": "Resin-Testsieger",
     "status": "Auf Lager",
     "highlight": "12K-Auflösung und Tilt-Release-Technik für rasend schnelle Miniaturen.",
-    "affiliate_url": "https://de.elegoo.com/pages/elegoo-saturn-4-ultra"
+    "affiliate_url": "https://www.amazon.de/dp/B0DT97Y26L?tag=3dprintertest-21"
   },
   {
     "id": "elegoo-mars-5-ultra",
@@ -117,7 +117,7 @@
     "badge": "Resin-Einstieg",
     "status": "Auf Lager",
     "highlight": "Kompakt, automatisches Leveling, perfekt für Tabletop & Schmuck.",
-    "affiliate_url": "https://de.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer"
+    "affiliate_url": "https://www.amazon.de/dp/B0D4VHPMCG?tag=3dprintertest-21"
   },
   {
     "id": "flashforge-ad5m",
@@ -132,6 +132,6 @@
     "badge": "CoreXY unter 300 €",
     "status": "Auf Lager",
     "highlight": "Schneller CoreXY-Einstieg mit Schnellwechsel-Düse (3 Sekunden).",
-    "affiliate_url": "https://eu.flashforge.com/products/adventurer-5m-3d-printer"
+    "affiliate_url": "https://www.amazon.de/dp/B0DMNJ57RG?tag=3dprintertest-21"
   }
 ]

@@ -5,9 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>3DPrinter-Test.com – Der richtige 3D-Drucker in 30 Sekunden</title>
 <meta name="description" content="Unabhängige 3D-Drucker-Tests 2026, geprüfte Preise und ein Kaufberater, der zu deinem Projekt passt.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fff;--alt:#f5f5f7;--ink:#1d1d1f;--mute:#6e6e73;--card:#fff;--line:#d2d2d7;--lnk:#0066cc;--blue:#0071e3;--m:#ff375f;--o:#ff9f0a;--y:#ffd60a;--t:#30d5c8;--b:#5e5ce6;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--alt:#111113;--ink:#f5f5f7;--mute:#a1a1a6;--card:#1c1c1e;--line:#3a3a3c;--lnk:#2997ff;color-scheme:dark}}
@@ -205,8 +202,8 @@ function qz(){
     el.innerHTML=`<p class="mute">Kaufberater · Frage ${qi+1} von 4</p><h2>${x.q}</h2><div class="opts c${x.c}">${x.o.map(o=>`<button class="opt" data-v="${o[0]}">${o[1]}</button>`).join('')}</div>`;
     el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st[x.k]=b.dataset.v;qi++;qz()});
   }else if(qi===Q.length){
-    el.innerHTML=`<p class="mute">Kaufberater · Frage 4 von 4</p><h2>Noch etwas, das wir wissen sollten?</h2><form class="fm" id="fm"><div><label for="n">Was möchtest du drucken? (optional)</label><textarea id="n" rows="2" placeholder="z. B. Ersatzteile fürs Wohnmobil, Geschenke für Kinder, leise im Arbeitszimmer"></textarea></div><div><label for="l">Sprache der E-Mail-Beratung</label><select id="l"><option>Deutsch</option><option>English</option><option>Français</option><option>Italiano</option></select></div><div><label for="e">E-Mail für die ausführliche Empfehlung (optional)</label><input id="e" type="email" placeholder="deine@email.de"><p class="fine">Kein Spam. Deine Daten werden nur für diese Beratung genutzt (<a href="datenschutz.html">Datenschutz</a>).</p></div><div style="text-align:center"><button class="pill" type="submit">Empfehlung anzeigen</button></div></form>`;
-    $('#fm').onsubmit=e=>{e.preventDefault();st.n=$('#n').value.trim();st.e=$('#e').value.trim();qi++;qz()};
+    el.innerHTML=`<p class="mute">Kaufberater · Frage 4 von 4</p><h2>Noch etwas, das wir wissen sollten?</h2><form class="fm" id="fm"><div><label for="n">Was möchtest du drucken? (optional)</label><textarea id="n" rows="2" placeholder="z. B. Ersatzteile fürs Wohnmobil, Geschenke für Kinder, leise im Arbeitszimmer"></textarea><p class="fine">Deine Angaben werden nur lokal im Browser für diese Empfehlung ausgewertet.</p></div><div style="text-align:center"><button class="pill" type="submit">Empfehlung anzeigen</button></div></form>`;
+    $('#fm').onsubmit=e=>{e.preventDefault();st.n=$('#n').value.trim();qi++;qz()};
   }else{
     const b=+st.b;
     let pool=P.filter(p=>p.price<=b);
@@ -217,7 +214,7 @@ function qz(){
     }
     pool.sort((a,c)=>c.rating-a.rating||a.price-c.price);
     const m=pool[0]||[...P].sort((a,c)=>a.price-c.price)[0];
-    el.innerHTML=`<div class="res"><p class="mute">Deine Empfehlung</p><h2><span class="grad">${m.name}</span></h2><p class="big">${m.affiliate_url.includes("amazon.de")?`ca. ${m.price} € (Tagespreis auf Amazon prüfen)`:`${m.price} €`}</p><p>${m.highlight}${m.price>b?' Mit deinen Wünschen reicht das Budget für kein Modell. Das ist das günstigste im Test.':''}${st.n?' Berücksichtigt: „'+esc(st.n)+'“.':''}</p>${st.e?'<p class="fine">Der E-Mail-Versand ist in dieser Version noch nicht angeschlossen.</p>':''}<p class="cta"><a class="pill" href="${m.affiliate_url}" target="_blank" rel="nofollow sponsored noopener">Aktuelles Angebot prüfen*</a><button class="pill o" id="rs">Neu starten</button></p></div>`;
+    el.innerHTML=`<div class="res"><p class="mute">Deine Empfehlung</p><h2><span class="grad">${m.name}</span></h2><p class="big">${m.affiliate_url.includes("amazon.de")?`ca. ${m.price} € (Tagespreis auf Amazon prüfen)`:`${m.price} €`}</p><p>${m.highlight}${m.price>b?' Mit deinen Wünschen reicht das Budget für kein Modell. Das ist das günstigste im Test.':''}${st.n?' Berücksichtigt: „'+esc(st.n)+'“.':''}</p><p class="cta"><a class="pill" href="${m.affiliate_url}" target="_blank" rel="nofollow sponsored noopener">Aktuelles Angebot prüfen*</a><button class="pill o" id="rs">Neu starten</button></p></div>`;
     $('#rs').onclick=()=>{st={};qi=0;qz()};
   }
 }
